@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Primera Compañía de Bomberos de El Palqui</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+<body class="bg-white text-black">
+
+  <!-- Header -->
+<header class="sticky top-0 z-50 bg-white">
+  <!-- Barra roja superior -->
+  <div class="bg-red-700 h-2 w-full"></div>
+  <div class="max-w-7xl mx-auto p-4 flex justify-between items-center">
+    <h1 class="text-lg md:text-xl font-bold">🚒 Primera Compañía de Bomberos de El Palqui</h1>
+    <nav class="hidden md:flex space-x-4">
+      <a href="#inicio" class="hover:underline">Inicio</a>
+      <a href="#historia" class="hover:underline">Historia</a>
+      <a href="#servicios" class="hover:underline">Servicios</a>
+      <a href="#galeria" class="hover:underline">Galería</a>
+      <a href="#contacto" class="hover:underline">Contacto</a>
+    </nav>
+    <div class="flex space-x-4 text-2xl">
+      <a href="https://www.facebook.com/primeracompania.elpalqui?locale=es_LA" target="_blank" aria-label="Facebook" class="text-[#1877F2] hover:opacity-80">
+        <i class="fa-brands fa-facebook"></i>
+      </a>
+      <a href="https://www.instagram.com/primeraelpalqui/" target="_blank" aria-label="Instagram" class="text-[#E4405F] hover:opacity-80">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://wa.me/56900000000" target="_blank" aria-label="WhatsApp" class="text-[#25D366] hover:opacity-80">
+        <i class="fa-brands fa-whatsapp"></i>
+      </a>
+    </div>
+  </div>
+</header>
+
+  <!-- Hero -->
+  <section id="inicio" class="relative bg-cover bg-center h-[50vh] md:h-[60vh] flex items-center justify-center" style="background-image: url('https://images.unsplash.com/photo-1605902711622-cfb43c44367f');">
+    <!-- Escudo de fondo (marca de agua completa) -->
+    <img src="https://scontent-scl3-1.xx.fbcdn.net/v/t1.6435-9/119919969_994225314338388_6152341899950422552_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeGZfPAhuZTdIIxbqp-LkKTO4lt03dXL9dniW3Td1cv12WfVjI00TEFp-XAFWzI4hvo&_nc_ohc=hKu4kV9R5JsQ7kNvwEjkQiD&_nc_oc=AdnR4Bs0-Umg_74eQ5L-5nxNo1Xrmp6IaGnzPmcbsGFTfVLfazRAPwajvwe4qVo2P9nWO3psz8tovEPciQPdPVPj&_nc_zt=23&_nc_ht=scontent-scl3-1.xx&_nc_gid=94ZdkwIrYFMvjmgSJlm_tQ&oh=00_AfoPdW5I4ljBDMRRJ0UhDnUWQfoYGzevoFzqY8AG8pih2Q&oe=698121A3" 
+         alt="Escudo Primera Compañía El Palqui" 
+         class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 mt-10 opacity-20 md:opacity-30 w-[70%] md:w-[50%] max-w-3xl pointer-events-none" />
+
+    <!-- Contenido -->
+    <div class="relative bg-black/ p-8 rounded-xl text-center text-black">
+      <h2 class="text-3xl font-bold mb-4">Al servicio de la comunidad</h2>
+      <p class="text-lg">Voluntarios comprometidos con su lema<br><strong>Trabajo, Vida y Sacrificio</strong></p>
+    </div>
+  </section>
+
+
+
+
+  
+  <!-- Historia -->
+  <section id="historia" class="max-w-5xl mx-auto p-8 bg-white text-gray-800 rounded-xl my-8">
+    <h3 class="text-2xl font-bold mb-4 text-red-700">Nuestra Historia</h3>
+    <p>
+      La Primera Compañía de Bomberos de El Palqui forma parte del Cuerpo de Bomberos,
+      sirviendo a la comunidad con vocación, disciplina y honor. Desde su fundación,
+      ha trabajado incansablemente en la protección de vidas y bienes.
+    </p>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="bg-white py-8">
+    <div class="max-w-5xl mx-auto p-8">
+      <h3 class="text-2xl font-bold mb-6 text-red-700">Servicios</h3>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gray-100 p-6 rounded-xl shadow">
+          <h4 class="font-bold mb-2">🔥 Incendios</h4>
+          <p>Respuesta rápida y profesional ante emergencias por fuego.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-xl shadow">
+          <h4 class="font-bold mb-2">🚑 Rescate</h4>
+          <p>Rescate vehicular, estructural y apoyo en emergencias.</p>
+        </div>
+        <div class="bg-gray-100 p-6 rounded-xl shadow">
+          <h4 class="font-bold mb-2">⚠️ Emergencias</h4>
+          <p>Apoyo a la comunidad en situaciones de riesgo y desastres.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería -->
+  <section id="galeria" class="max-w-6xl mx-auto p-8 bg-white text-gray-800 rounded-xl my-8">
+    <h3 class="text-2xl font-bold mb-6 text-red-700">Galería de Fotos</h3>
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+
+      <div class="relative group overflow-hidden rounded-xl shadow-md">
+        <img src="https://images.unsplash.com/photo-1605902711622-cfb43c44367f" alt="Incendio estructural" class="w-full h-64 object-cover transition duration-300 ease-in-out group-hover:scale-105 group-hover:brightness-110" />
+        <div class="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-sm p-2 text-center">Incendio estructural</div>
+      </div>
+
+      <div class="relative group overflow-hidden rounded-xl shadow-md">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e37b190418e" alt="Trabajo en emergencias" class="w-full h-64 object-cover transition duration-300 ease-in-out group-hover:scale-105 group-hover:brightness-110" />
+        <div class="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-sm p-2 text-center">Trabajo en emergencias</div>
+      </div>
+
+      <div class="relative group overflow-hidden rounded-xl shadow-md">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba" alt="Rescate vehicular" class="w-full h-64 object-cover transition duration-300 ease-in-out group-hover:scale-105 group-hover:brightness-110" />
+        <div class="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-sm p-2 text-center">Rescate vehicular</div>
+      </div>
+
+      <div class="relative group overflow-hidden rounded-xl shadow-md">
+        <img src="C:\Users\Eduardo Castillo\Desktop\nuevo\images/entrenamiento3.jpg"" alt="Entrenamiento bomberil" class="w-full h-64 object-cover transition duration-300 ease-in-out group-hover:scale-105 group-hover:brightness-110" />
+        <div class="absolute bottom-0 left-0 right-0 bg-black/60 text-white text-sm p-2 text-center">Entrenamiento bomberil</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Donaciones -->
+  <section id="donaciones" class="bg-white py-12">
+    <div class="max-w-5xl mx-auto p-8 text-center">
+      <h3 class="text-2xl font-bold mb-4 text-red-700">Apóyanos con tu Donación</h3>
+      <p class="mb-6 text-lg">
+        La Primera Compañía de Bomberos de El Palqui se financia gracias al apoyo de la comunidad.
+        Tu aporte nos ayuda a mantener equipos, vehículos y capacitación de nuestros voluntarios.
+      </p>
+      <p class="text-sm text-gray-600">* Próximamente integración con WebPay / Mercado Pago</p>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="max-w-5xl mx-auto p-8 bg-white text-gray-800 rounded-xl my-8">
+    <h3 class="text-2xl font-bold mb-4 text-red-700">Contacto</h3>
+    <p><strong>📍 Ubicación:</strong> Galvarino 104 El Palqui, Región de Coquimbo, Chile</p>
+    <p><strong>📞 Emergencias:</strong> 132</p>
+    <p><strong>📧 Correo:</strong> contacto@bomberoselpalqui.cl</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 text-black text-center p-6">
+    <p class="mb-2">© 2026 Primera Compañía de Bomberos de El Palqui</p>
+    <div class="flex justify-center space-x-6 text-2xl">
+      <a href="https://www.facebook.com/primeracompania.elpalqui?locale=es_LA" target="_blank" aria-label="Facebook" class="text-[#1877F2] hover:opacity-80">
+          <i class="fa-brands fa-facebook"></i>
+        </a>
+      <a href="https://www.instagram.com/primeraelpalqui/?hl=es" target="_blank" aria-label="Instagram" class="text-[#E4405F] hover:opacity-80">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+      <a href="https://wa.me/56900000000" target="_blank" aria-label="WhatsApp" class="text-[#25D366] hover:opacity-80">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+    </div>
+  </footer>
+
+</body>
+</html>
